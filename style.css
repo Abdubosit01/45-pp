@@ -1,0 +1,154 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    
+}
+
+header{
+    display: flex;
+    align-items: center;justify-content: space-around;
+    border: 1px solid rgb(192, 188, 188);
+    height: 100px;
+    
+}
+
+
+
+
+
+nav{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+span{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+
+button{
+    width: 256px;
+    height: 36px;
+    border-radius: 15px;
+    border: none;
+    background-color: rgba(252, 0, 74, 1);
+    color: white;
+}
+
+
+
+
+
+
+
+.s{ 
+display: flex;
+align-items: center;
+justify-content: center;
+height: 500px;
+
+}
+
+.im{
+    width: 95%;
+}
+
+
+
+
+h2{
+    font-size: 30px;
+}
+
+
+
+
+
+
+main{
+    margin-top: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
